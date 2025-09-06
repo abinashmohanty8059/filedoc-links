@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/video",
+      "destination": "https://play.google.com/store/apps/details?id=com.facebook.katana",
+      "permanent": false
+    },
+    {
+      "source": "/video/:path*",
+      "destination": "https://play.google.com/store/apps/details?id=com.facebook.katana",
+      "permanent": false
+    }
+  ]
+}
